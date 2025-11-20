@@ -1,0 +1,40 @@
+.whatsappButton {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background-color: #25D366;
+  color: var(--white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--shadow-lg);
+  transition: var(--transition);
+  z-index: 50;
+}
+
+.whatsappButton:hover {
+  background-color: #20c354;
+  transform: scale(1.1);
+}
+
+.whatsappButton svg {
+  width: 35px;
+  height: 35px;
+}
+
+@media (max-width: 768px) {
+  .whatsappButton {
+    bottom: 1rem;
+    right: 1rem;
+    width: 50px;
+    height: 50px;
+  }
+
+  .whatsappButton svg {
+    width: 28px;
+    height: 28px;
+  }
+}

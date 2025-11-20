@@ -1,0 +1,110 @@
+.bookingPage {
+  min-height: 100vh;
+}
+
+.header {
+  background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+  color: var(--white);
+  padding: 4rem 0;
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.header h1 {
+  color: var(--white);
+}
+
+.content {
+  margin-bottom: 3rem;
+}
+
+.bookingOptions {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+.option {
+  background: var(--white);
+  border: 2px solid var(--border-color);
+  padding: 2rem;
+  border-radius: var(--border-radius);
+  text-align: center;
+  transition: var(--transition);
+}
+
+.option:hover {
+  border-color: var(--primary-color);
+  box-shadow: var(--shadow-md);
+}
+
+.option h2 {
+  color: var(--text-dark);
+  margin-bottom: 1rem;
+}
+
+.option p {
+  margin-bottom: 1rem;
+  color: var(--text-light);
+}
+
+.button {
+  display: inline-block;
+  background-color: var(--primary-color);
+  color: var(--white);
+  padding: 0.75rem 2rem;
+  border-radius: var(--border-radius);
+  font-weight: 600;
+  transition: var(--transition);
+  text-decoration: none;
+  margin-bottom: 1rem;
+}
+
+.button:hover {
+  background-color: var(--secondary-color);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.info {
+  margin-bottom: 3rem;
+  background: var(--background-light);
+  padding: 2rem;
+  border-radius: var(--border-radius);
+}
+
+.info h3 {
+  color: var(--primary-color);
+  margin-bottom: 1rem;
+}
+
+.info ul {
+  margin-left: 1.5rem;
+}
+
+.info li {
+  margin-bottom: 0.5rem;
+  color: var(--text-light);
+}
+
+@media (max-width: 768px) {
+  .header {
+    padding: 2rem 0;
+    margin-bottom: 2rem;
+  }
+
+  .header h1 {
+    font-size: 1.75rem;
+  }
+
+  .bookingOptions {
+    grid-template-columns: 1fr;
+  }
+}

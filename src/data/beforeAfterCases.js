@@ -1,0 +1,66 @@
+export const beforeAfterCases = [
+  {
+    id: 1,
+    service: 'ortodoncia',
+    title: 'Alineación completa con brackets',
+    description: 'Paciente con maloclusión severa. Tratamiento realizado en 24 meses.',
+    beforeImage: '/images/cases/case1-before.jpg',
+    afterImage: '/images/cases/case1-after.jpg',
+    duration: '24 meses',
+    treatment: 'Brackets cerámicos',
+  },
+  {
+    id: 2,
+    service: 'implantes-dentales',
+    title: 'Implante dental con corona',
+    description: 'Reemplazo de pieza perdida con implante integrado.',
+    beforeImage: '/images/cases/case2-before.jpg',
+    afterImage: '/images/cases/case2-after.jpg',
+    duration: '4 meses',
+    treatment: 'Implante + Corona de porcelana',
+  },
+  {
+    id: 3,
+    service: 'blanqueamiento',
+    title: 'Blanqueamiento dental profesional',
+    description: 'Dientes decolorados por el consumo de café y tabaco.',
+    beforeImage: '/images/cases/case3-before.jpg',
+    afterImage: '/images/cases/case3-after.jpg',
+    duration: '1 sesión',
+    treatment: 'Blanqueamiento con luz LED',
+  },
+  {
+    id: 4,
+    service: 'estetica-dental',
+    title: 'Carillas de porcelana',
+    description: 'Mejora de la forma y color de los dientes frontales.',
+    beforeImage: '/images/cases/case4-before.jpg',
+    afterImage: '/images/cases/case4-after.jpg',
+    duration: '2 sesiones',
+    treatment: 'Carillas cerámicas (6 piezas)',
+  },
+  {
+    id: 5,
+    service: 'rehabilitacion-oral',
+    title: 'Rehabilitación oral completa',
+    description: 'Reconstrucción de múltiples dientes con coronas.',
+    beforeImage: '/images/cases/case5-before.jpg',
+    afterImage: '/images/cases/case5-after.jpg',
+    duration: '6 meses',
+    treatment: 'Coronas de porcelana',
+  },
+  {
+    id: 6,
+    service: 'odontopediatria',
+    title: 'Corrección de mordida infantil',
+    description: 'Corrección de maloclusión en paciente pediátrico.',
+    beforeImage: '/images/cases/case6-before.jpg',
+    afterImage: '/images/cases/case6-after.jpg',
+    duration: '18 meses',
+    treatment: 'Aparatología removible',
+  },
+];
+
+export const getCasesByService = (serviceSlug) => {
+  return beforeAfterCases.filter(caseItem => caseItem.service === serviceSlug);
+};
